@@ -9,4 +9,7 @@ Am Projekt arbeiten:
 
 ## Projektidee
 
-Wir analysieren, in welchen Ländern die Malaria-Inzidenz im Zeitraum von 2014 bis 2024 am stärksten gesunken ist und in welchen Ländern sie hingegen zugenommen hat. Darüber hinaus untersuchen wir die möglichen Ursachen und Einflussfaktoren dieser Entwicklungen.
+Wir analysieren, in welchen Ländern die Malaria-Inzidenz im Zeitraum von 2014 bis 2024 am stärksten abgenommen beziehungweise zugenommen hat. Darüber hinaus untersuchen wir die möglichen Ursachen und Einflussfaktoren dieser Entwicklungen.
+
+## Datenquellen
+- https://ourworldindata.org/grapher/incidence-of-malaria?country=KEN~MWI~SOM~IND
